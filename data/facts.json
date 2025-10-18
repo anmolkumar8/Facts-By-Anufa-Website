@@ -1,0 +1,124 @@
+{
+  "facts": [
+    {
+      "id": 1,
+      "category": "space",
+      "title": "Time Dilation on GPS Satellites",
+      "description": "GPS satellites experience time 38 microseconds faster per day than Earth due to Einstein's relativity. Without accounting for this, GPS would be off by 6 miles daily! This proves Einstein's theories are essential for modern technology."
+    },
+    {
+      "id": 2,
+      "category": "science",
+      "title": "Quantum Entanglement Communication",
+      "description": "Scientists have achieved quantum teleportation over 1400 kilometers! When two particles are quantumly entangled, measuring one instantly affects the other, no matter the distance. This 'spooky action' could revolutionize secure communication."
+    },
+    {
+      "id": 3,
+      "category": "tech",
+      "title": "The Internet Weighs 50 Grams",
+      "description": "The entire internet weighs roughly the same as a strawberry! This calculation considers all the electrons moving through servers and cables worldwide. Every email, video, and website contributes to this surprisingly light digital universe."
+    },
+    {
+      "id": 4,
+      "category": "nature",
+      "title": "Trees Can Talk to Each Other",
+      "description": "Trees communicate through the 'Wood Wide Web' - a network of underground fungi that connects forest roots. They share nutrients, water, and even warning signals about insect attacks. A single forest is essentially one giant interconnected organism!"
+    },
+    {
+      "id": 5,
+      "category": "psychology",
+      "title": "The Tetris Effect on Dreams",
+      "description": "Play Tetris for hours, and you'll start seeing falling blocks in your dreams! This phenomenon, called the Tetris Effect, shows how repetitive activities reshape our subconscious mind and can even help treat PTSD by disrupting traumatic memories."
+    },
+    {
+      "id": 6,
+      "category": "space",
+      "title": "Diamond Rain on Neptune",
+      "description": "It literally rains diamonds on Neptune and Uranus! The extreme pressure and temperature conditions compress methane into diamond crystals that fall like hailstones. Scientists estimate 1000 tons of diamonds rain down every year!"
+    },
+    {
+      "id": 7,
+      "category": "biology",
+      "title": "Immortal Jellyfish Reverses Aging",
+      "description": "The Turritopsis dohrnii jellyfish can reverse its aging process and become young again! When facing death, disease, or old age, it transforms back into a baby polyp. It's biologically immortal and could theoretically live forever."
+    },
+    {
+      "id": 8,
+      "category": "tech",
+      "title": "Your Smartphone Has More Computing Power Than NASA's 1969 Moon Mission",
+      "description": "The Apollo 11 guidance computer had 4KB of memory and operated at 0.043MHz. Your smartphone is literally millions of times more powerful than the computer that landed humans on the moon. We carry supercomputers in our pockets!"
+    },
+    {
+      "id": 9,
+      "category": "physics",
+      "title": "You're Never Touching Anything",
+      "description": "Atoms never actually touch due to electromagnetic forces between electrons. When you 'touch' something, you're feeling the electromagnetic repulsion between your atoms and the object's atoms. You're essentially levitating above everything you touch!"
+    },
+    {
+      "id": 10,
+      "category": "ocean",
+      "title": "Ocean's Deepest Point Could Swallow Everest",
+      "description": "The Mariana Trench's Challenger Deep is so deep (36,200 feet) that if Mount Everest was placed at the bottom, its peak would still be over a mile underwater! The pressure there is 1,086 times greater than at sea level."
+    },
+    {
+      "id": 11,
+      "category": "psychology",
+      "title": "Your Brain Creates False Memories",
+      "description": "Every time you remember something, your brain slightly changes that memory. This means your oldest memories are likely very different from what actually happened. Your brain is constantly rewriting your personal history!"
+    },
+    {
+      "id": 12,
+      "category": "biology",
+      "title": "Tardigrades Can Survive in Space",
+      "description": "Water bears (tardigrades) can survive the vacuum of space, extreme radiation, and temperatures from -273°C to 151°C! They can dry out completely for decades and come back to life when rehydrated. They're Earth's ultimate survivors!"
+    },
+    {
+      "id": 13,
+      "category": "space",
+      "title": "Black Holes Slow Down Time",
+      "description": "Near a black hole, time moves slower due to gravitational time dilation. If you watched someone fall into a black hole, you'd see them slow down and freeze at the event horizon, while they'd experience falling normally. Time is relative!"
+    },
+    {
+      "id": 14,
+      "category": "ocean",
+      "title": "Bioluminescent Waves",
+      "description": "Some ocean waves glow electric blue due to bioluminescent plankton called dinoflagellates! When disturbed, they emit light as a defense mechanism. Swimming in these waters is like swimming through liquid starlight!"
+    },
+    {
+      "id": 15,
+      "category": "nature",
+      "title": "Mushrooms Create Internet Networks",
+      "description": "Mycorrhizal networks connect up to 90% of plant species through fungal threads spanning forests. These 'mushroom internets' can stretch for miles, allowing plants to share resources and information across vast distances. Nature had the internet first!"
+    },
+    {
+      "id": 16,
+      "category": "physics",
+      "title": "Quantum Tunneling in Your Body",
+      "description": "Quantum tunneling occurs billions of times per second in your body! Enzymes use this quantum effect to speed up chemical reactions essential for life. Without quantum mechanics, cellular processes would be too slow to sustain life."
+    },
+    {
+      "id": 17,
+      "category": "tech",
+      "title": "AI Can Predict Personality from Eye Movements",
+      "description": "Advanced AI can determine personality traits just by tracking your eye movements! The way you look around reveals whether you're curious, conscientious, neurotic, or extroverted. Your eyes are windows to your algorithmic soul."
+    },
+    {
+      "id": 18,
+      "category": "biology",
+      "title": "Your Body Glows in the Dark",
+      "description": "Humans are bioluminescent! Your body emits a faint visible light due to metabolic reactions, but it's 1,000 times weaker than what our eyes can see. Special cameras can capture this human aura, and it's brightest around your face!"
+    },
+    {
+      "id": 19,
+      "category": "space",
+      "title": "Rogue Planets Wandering Space",
+      "description": "Billions of 'rogue planets' drift through space without orbiting any star! These cosmic nomads were ejected from their solar systems and now roam the galaxy in eternal darkness. Some might even harbor life in subsurface oceans!"
+    },
+    {
+      "id": 20,
+      "category": "psychology",
+      "title": "Rubber Hand Illusion Tricks Your Brain",
+      "description": "In the rubber hand illusion, your brain can be tricked into feeling like a fake rubber hand is part of your body! This reveals how malleable our sense of self is and how our brain constructs our perception of our own body."
+    }
+  ]
+}

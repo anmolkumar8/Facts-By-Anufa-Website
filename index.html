@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facts By Anufa - Discover Mind-Blowing Facts</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <!-- Logo -->
+                <div class="logo">
+                    <i class="fas fa-brain logo-icon"></i>
+                    <span class="logo-text">Facts By Anufa</span>
+                </div>
+                
+                <!-- Navigation -->
+                <nav class="nav">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="facts.html" class="nav-link">Facts</a>
+                    <a href="#categories" class="nav-link">Categories</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                
+                <!-- Mobile Menu Toggle -->
+                <div class="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Discover Mind-Blowing Facts Every Day!</h1>
+                <p class="hero-subtitle">Explore the fascinating world of science, space, history, and technology</p>
+                <a href="https://youtube.com/@factsbyanufa" target="_blank" class="cta-button">
+                    <i class="fab fa-youtube"></i>
+                    Visit Our Channel
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Facts Carousel -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Facts</h2>
+            <div class="carousel-container">
+                <div class="carousel">
+                    <div class="carousel-slide active">
+                        <div class="featured-card">
+                            <div class="featured-icon">
+                                <i class="fas fa-gem"></i>
+                            </div>
+                            <h3>Diamond Rain on Neptune</h3>
+                            <p>It literally rains diamonds on Neptune and Uranus! Scientists estimate 1000 tons of diamonds fall like hailstones every year!</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="featured-card">
+                            <div class="featured-icon">
+                                <i class="fas fa-atom"></i>
+                            </div>
+                            <h3>Quantum Magic in Your Body</h3>
+                            <p>Quantum tunneling occurs billions of times per second in your body! Without quantum mechanics, life itself would be impossible!</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="featured-card">
+                            <div class="featured-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3>Your Brain Rewrites History</h3>
+                            <p>Every time you remember something, your brain changes that memory. Your oldest memories are likely very different from reality!</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="carousel-indicators">
+                    <span class="indicator active"></span>
+                    <span class="indicator"></span>
+                    <span class="indicator"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Filter Section -->
+    <section id="categories" class="search-filter-section">
+        <div class="container">
+            <div class="search-filter-wrapper">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Search for facts..." class="search-input">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+                <div class="filter-buttons">
+                    <a href="facts.html" class="filter-btn active">All Facts</a>
+                    <a href="facts.html#space" class="filter-btn">Space</a>
+                    <a href="facts.html#science" class="filter-btn">Science</a>
+                    <a href="facts.html#tech" class="filter-btn">Tech</a>
+                    <a href="facts.html#nature" class="filter-btn">Nature</a>
+                    <a href="facts.html#biology" class="filter-btn">Biology</a>
+                    <a href="facts.html#physics" class="filter-btn">Physics</a>
+                    <a href="facts.html#psychology" class="filter-btn">Psychology</a>
+                    <a href="facts.html#ocean" class="filter-btn">Ocean</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facts Section -->
+    <section id="facts" class="facts-section">
+        <div class="container">
+            <h2 class="section-title">Amazing Facts Collection</h2>
+            <div class="facts-grid" id="facts-grid">
+                <div class="fact-card" data-category="space" style="opacity: 1; transform: translateY(0);">
+                    <div class="fact-card-inner">
+                        <div class="fact-card-content">
+                            <div class="fact-header">
+                                <span class="fact-category">Space</span>
+                                <h3 class="fact-title">GPS Satellites Prove Einstein Daily</h3>
+                            </div>
+                            <p class="fact-description">GPS satellites experience time 38 microseconds faster per day than Earth due to Einstein's relativity. Without accounting for this, GPS would be off by 6 miles daily!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fact-card" data-category="tech" style="opacity: 1; transform: translateY(0);">
+                    <div class="fact-card-inner">
+                        <div class="fact-card-content">
+                            <div class="fact-header">
+                                <span class="fact-category">Technology</span>
+                                <h3 class="fact-title">The Internet Weighs 50 Grams</h3>
+                            </div>
+                            <p class="fact-description">The entire internet weighs roughly the same as a strawberry! This calculation considers all the electrons moving through servers and cables worldwide.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fact-card" data-category="biology" style="opacity: 1; transform: translateY(0);">
+                    <div class="fact-card-inner">
+                        <div class="fact-card-content">
+                            <div class="fact-header">
+                                <span class="fact-category">Biology</span>
+                                <h3 class="fact-title">Immortal Jellyfish Reverses Aging</h3>
+                            </div>
+                            <p class="fact-description">The Turritopsis dohrnii jellyfish can reverse its aging process and become young again! When facing death, it transforms back into a baby polyp. It's biologically immortal!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fact-card" data-category="psychology" style="opacity: 1; transform: translateY(0);">
+                    <div class="fact-card-inner">
+                        <div class="fact-card-content">
+                            <div class="fact-header">
+                                <span class="fact-category">Psychology</span>
+                                <h3 class="fact-title">Your Brain Creates False Memories</h3>
+                            </div>
+                            <p class="fact-description">Every time you remember something, your brain slightly changes that memory. Your oldest memories are likely very different from what actually happened!</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fact-card" data-category="science" style="opacity: 1; transform: translateY(0);">
+                    <div class="fact-card-inner">
+                        <div class="fact-card-content">
+                            <div class="fact-header">
+                                <span class="fact-category">Science</span>
+                                <h3 class="fact-title">Quantum Entanglement Communication</h3>
+                            </div>
+                            <p class="fact-description">Scientists have achieved quantum teleportation over 1400 kilometers! When two particles are quantumly entangled, measuring one instantly affects the other.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fact-card" data-category="nature" style="opacity: 1; transform: translateY(0);">
+                    <div class="fact-card-inner">
+                        <div class="fact-card-content">
+                            <div class="fact-header">
+                                <span class="fact-category">Nature</span>
+                                <h3 class="fact-title">Trees Can Talk to Each Other</h3>
+                            </div>
+                            <p class="fact-description">Trees communicate through the 'Wood Wide Web' - a network of underground fungi that connects forest roots. They share nutrients and warning signals!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="facts-cta">
+                <p>Want to explore more amazing facts?</p>
+                <a href="facts.html" class="explore-more-btn">
+                    <i class="fas fa-rocket"></i>
+                    Explore All 500+ Facts
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Facts By Anufa</h2>
+                    <p>Welcome to Facts By Anufa, your gateway to the most fascinating facts from across the universe! Our mission is to spark curiosity and expand knowledge through carefully curated, mind-blowing facts spanning quantum physics, space mysteries, cutting-edge technology, marine wonders, psychology secrets, and biological marvels.</p>
+                    <p>From diamond rain on distant planets to the quantum magic happening in your cells right now, every fact is researched and presented to ignite your imagination and reveal the extraordinary hidden within the ordinary. Join our growing community of knowledge seekers and discover something amazing every day!</p>
+                    <a href="https://youtube.com/@factsbyanufa" target="_blank" class="subscribe-btn">
+                        <i class="fab fa-youtube"></i>
+                        Subscribe to Our Channel
+                    </a>
+                </div>
+                <div class="about-visual">
+                    <div class="stats-container">
+                        <div class="stat">
+                            <div class="stat-number">2000+</div>
+                            <div class="stat-label">Mind-Blowing Facts</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">100K+</div>
+                            <div class="stat-label">Curious Minds</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">9</div>
+                            <div class="stat-label">Diverse Categories</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Stay Connected</h2>
+            <div class="contact-content">
+                <div class="newsletter-signup">
+                    <h3>Get Weekly Facts</h3>
+                    <p>Subscribe to receive amazing facts directly in your inbox!</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" class="newsletter-input">
+                        <button class="newsletter-btn">Subscribe</button>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="https://twitter.com/factsbyanufa" target="_blank" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com/factsbyanufa" target="_blank" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://facebook.com/factsbyanufa" target="_blank" class="social-icon">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://youtube.com/@factsbyanufa" target="_blank" class="social-icon">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-brain logo-icon"></i>
+                    <span class="logo-text">Facts By Anufa</span>
+                </div>
+                <div class="footer-text">
+                    <p>&copy; 2025 Facts By Anufa. All rights reserved. | Expanding minds, one fact at a time.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading Animation -->
+    <div class="loading-screen" id="loading-screen">
+        <div class="loading-animation">
+            <div class="loading-brain">
+                <i class="fas fa-brain"></i>
+            </div>
+            <div class="loading-text">Loading Amazing Facts...</div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
